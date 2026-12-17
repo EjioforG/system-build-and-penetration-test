@@ -1,5 +1,7 @@
 # System Build and Penetration Test
 
+[Network architecture](reports/network-architecture.md) · [Assessment report](reports/penetration-test-report.md) · [Evidence index](reports/figure-index.md) · [Case study](https://ejiofor-soc-portfolio.vercel.app/#case-2)
+
 > **A documented vulnerable-network lab build and authorized penetration-test assessment.**
 
 This project records the design of an isolated, intentionally vulnerable network lab, the security assessment performed against it, the evidence collected, and a prioritized remediation plan. It is intended for cybersecurity education and portfolio review—not for use against systems without explicit authorization.
@@ -49,3 +51,7 @@ This is a deliberately vulnerable training environment. Do not reproduce the tec
 **Project:** System Build and Penetration Test  
 **Assessment period:** July 2026  
 **Status:** Documentation and evidence collection
+
+---
+
+[Security portfolio](https://ejiofor-soc-portfolio.vercel.app)
